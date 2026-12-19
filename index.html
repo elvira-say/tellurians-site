@@ -298,6 +298,9 @@ body.ready .wordmark span.lv-in{ animation:lvIn .70s cubic-bezier(.16,.9,.3,1) b
 }
 @media (max-width:420px){ .f-sign{ display:none } .f-sfx b{ display:none } .lang-sw{ padding:0 }
 }
+@media (max-width:600px){ .f-sign,.f-dots,.f-line,.f-sfx b{ display:none } .lang-sw{ padding:0 } .footer{ gap:calc(var(--u)*0.011) } .f-cta{ flex:0 1 auto; min-width:0 } .f-cta b,.f-cta a,.f-cta .site{ letter-spacing:.14em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis } .f-qr{ flex:none } }
+.rotate-hint{ display:none }
+@media (pointer:coarse) and (orientation:landscape) and (max-height:500px){ .rotate-hint{ display:flex; position:fixed; inset:0; z-index:1000; background:#0b0b0a; color:rgba(233,224,208,.82); align-items:center; justify-content:center; text-align:center; font-size:11px; letter-spacing:.28em; text-transform:uppercase; line-height:2.2 } .rotate-hint svg{ display:block; margin:0 auto 18px; width:34px; height:34px; opacity:.8 } }
 html.cur-on, html.cur-on *{ cursor:none !important }
 html.cur-on input, html.cur-on textarea{ cursor:text !important }
 .cur{ position:fixed; left:0; top:0; z-index:200; pointer-events:none; --cc:233,224,208; --curE:cubic-bezier(.2,.85,.25,1); opacity:0; transition:opacity .35s ease }
@@ -501,7 +504,7 @@ body.day .f-theme .dial::after{ transform:translateX(100%) }
 @media (min-aspect-ratio:16/9) and (max-height:800px){ .manifesto{ top:78.8% }
 }</style>
 </head>
-<body>
+<body><div class="rotate-hint" aria-live="polite"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M3 9a9 9 0 0 1 4-5.5M21 15a9 9 0 0 1-4 5.5"/></svg>Поверните телефон вертикально<br>Please rotate your phone</div></div>
 
 <canvas id="gl" aria-hidden="true"></canvas>
 
