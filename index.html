@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script>document.documentElement.className="js";(function(){var P=window.__TLLNS_PRE__={};["albedo.webp","height.webp","plate.webp","thumb.webp"].forEach(function(n){var u=new URL("./"+n,location.href).href;try{P[u]=fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.blob()});P[u].catch(function(){})}catch(e){}})})();</script>
-<link rel="preload" as="image" href="./thumb.webp">
+<script>document.documentElement.className="js";window.__TLLNS_CDN__="https://cdn.jsdelivr.net/gh/elvira-say/tellurians-site@main/";(function(){var P=window.__TLLNS_PRE__={},M=[window.__TLLNS_CDN__,"https://gcore.jsdelivr.net/gh/elvira-say/tellurians-site@main/"];function g(u,c){return fetch(u,{signal:c.signal}).then(function(r){if(!r.ok)throw new Error(r.status);return r.blob()}).then(function(b){if(!b.size)throw new Error("empty");return b})}["albedo.webp","height.webp","plate.webp","thumb.webp"].forEach(function(n){var u=new URL("./"+n,location.href).href;try{var cs=[],src=[u].concat(M.map(function(m){return m+n}));P[u]=new Promise(function(res,rej){var left=src.length,done=false;src.forEach(function(x,i){var c=window.AbortController?new AbortController():{signal:undefined,abort:function(){}};cs.push(c);setTimeout(function(){if(done)return;g(x,c).then(function(b){if(done)return;done=true;cs.forEach(function(o,j){if(j!==i)try{o.abort()}catch(e){}});res(b)},function(){if(--left===0&&!done)rej(new Error("all sources failed"))})},i>1?1500:0)})});P[u].catch(function(){})}catch(e){}})})();</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="preload" crossorigin="anonymous" as="image" href="https://cdn.jsdelivr.net/gh/elvira-say/tellurians-site@main/thumb.webp">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=5">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230c0d0c'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23413d38'/%3E%3Cpath d='M16 7a9 9 0 0 1 8.5 6.1A9 9 0 0 0 16 7Z' fill='%23e9e0d0'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#0C0D0C">
@@ -19,7 +19,7 @@
 @font-face{ font-family:'TL Grotesk'; src:url('./inter_cyr.woff2') format('woff2'); font-weight:100 900; font-display:block; font-style:normal; unicode-range:U+0400-04FF; }
 @font-face{ font-family:'TL Script'; src:url('./script.woff2') format('woff2'); font-weight:400; font-display:block; font-style:normal;
 }
-:root{ --paper-noise:url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'180'%20height%3D'180'%3E%3Cfilter%20id%3D'n'%3E%3CfeTurbulence%20type%3D'fractalNoise'%20baseFrequency%3D'0.86'%20numOctaves%3D'4'%20stitchTiles%3D'stitch'%2F%3E%3CfeColorMatrix%20type%3D'saturate'%20values%3D'0'%2F%3E%3CfeComponentTransfer%3E%3CfeFuncA%20type%3D'linear'%20slope%3D'.30'%2F%3E%3C%2FfeComponentTransfer%3E%3C%2Ffilter%3E%3Crect%20width%3D'180'%20height%3D'180'%20filter%3D'url(%2523n)'%20opacity%3D'.55'%2F%3E%3C%2Fsvg%3E"); --mark:url('./mark.webp'); --rose-mask:var(--mark); --u: min(108vh, 150vw); --u: min(108svh, 150vw); --pad: clamp(16px, 4.2vw, 88px); --frame: min(100vw, calc(var(--u) * 1.52)); --cream:#E9E0D0; --cream-rgb:233,224,208; --paper:#B7B4AE; --paper-ink:#100F0D; --acc-orange:#D9662B; --acc-sage:#6E7E6B; --acc-teal:#43757C; --acc-grey:#B2ADA5; --fs-micro: clamp(8.6px, calc(var(--u) * 0.0083), 15px); --fs-index: clamp(19px, calc(var(--u) * 0.0200), 38px); --tr-micro: 0.295em; --pd: calc(var(--u) * 0.2974); --mk:9.2s; --mkE:cubic-bezier(.16,.9,.2,1); --pcy: 44.65%; --orbit:calc(var(--pd) * 1.869); --px:0; --py:0;
+:root{ --paper-noise:url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'180'%20height%3D'180'%3E%3Cfilter%20id%3D'n'%3E%3CfeTurbulence%20type%3D'fractalNoise'%20baseFrequency%3D'0.86'%20numOctaves%3D'4'%20stitchTiles%3D'stitch'%2F%3E%3CfeColorMatrix%20type%3D'saturate'%20values%3D'0'%2F%3E%3CfeComponentTransfer%3E%3CfeFuncA%20type%3D'linear'%20slope%3D'.30'%2F%3E%3C%2FfeComponentTransfer%3E%3C%2Ffilter%3E%3Crect%20width%3D'180'%20height%3D'180'%20filter%3D'url(%2523n)'%20opacity%3D'.55'%2F%3E%3C%2Fsvg%3E"); --mark:url('https://cdn.jsdelivr.net/gh/elvira-say/tellurians-site@main/mark.webp'); --rose-mask:var(--mark); --u: min(108vh, 150vw); --u: min(108svh, 150vw); --pad: clamp(16px, 4.2vw, 88px); --frame: min(100vw, calc(var(--u) * 1.52)); --cream:#E9E0D0; --cream-rgb:233,224,208; --paper:#B7B4AE; --paper-ink:#100F0D; --acc-orange:#D9662B; --acc-sage:#6E7E6B; --acc-teal:#43757C; --acc-grey:#B2ADA5; --fs-micro: clamp(8.6px, calc(var(--u) * 0.0083), 15px); --fs-index: clamp(19px, calc(var(--u) * 0.0200), 38px); --tr-micro: 0.295em; --pd: calc(var(--u) * 0.2974); --mk:9.2s; --mkE:cubic-bezier(.16,.9,.2,1); --pcy: 44.65%; --orbit:calc(var(--pd) * 1.869); --px:0; --py:0;
 }
 *,*::before,*::after{ box-sizing:border-box; }
 html,body{ height:100%; }
@@ -622,7 +622,7 @@ body.day .f-theme .dial::after{ transform:translateX(100%) }
 <g fill="rgba(233,224,208,0.85)"><circle cx="0.9" cy="0.9" r="1.1"/><circle cx="99.1" cy="0.9" r="1.1"/>
 <circle cx="0.9" cy="99.1" r="1.1"/><circle cx="99.1" cy="99.1" r="1.1"/></g></svg>
           <div class="panel-shot">
-            <img src="./thumb.webp" alt="" width="560" height="440" decoding="async">
+            <img src="https://cdn.jsdelivr.net/gh/elvira-say/tellurians-site@main/thumb.webp" crossorigin="anonymous" alt="" width="560" height="440" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='./thumb.webp'}">
             <div class="panel-ov"><svg style="position:absolute;inset:0;width:100%;height:100%" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
 <g stroke="rgba(233,224,208,0.82)" stroke-width=".7" vector-effect="non-scaling-stroke" fill="none">
 <path d="M14 22V16H21M86 22V16H79"/>
@@ -664,7 +664,7 @@ body.day .f-theme .dial::after{ transform:translateX(100%) }
 
       <div class="worldmap d2 reveal" data-d style="animation-delay:1.5s">
         <div class="bracket-box"><i class="tl"></i><i class="tr"></i><i class="bl"></i><i class="br"></i></div>
-        <div class="wm" style="--wm:url('./worldmap.png')"></div>
+        <div class="wm" style="--wm:url('https://cdn.jsdelivr.net/gh/elvira-say/tellurians-site@main/worldmap.png')"></div>
       </div>
 
     </div><!-- /hud -->
@@ -704,7 +704,7 @@ body.day .f-theme .dial::after{ transform:translateX(100%) }
 <circle cx="101" cy="52" r="4.2" fill="#C1502A"/></svg></div>
       <div class="dy diagonal s14"></div>
 
-      <div class="dy land s15"><img src="./thumb.webp" alt="" decoding="async"></div>
+      <div class="dy land s15"><img src="https://cdn.jsdelivr.net/gh/elvira-say/tellurians-site@main/thumb.webp" crossorigin="anonymous" alt="" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='./thumb.webp'}"></div>
       <div class="dy vline-d s16"><i></i></div>
 
       <!-- The foot of the sheet. On a poster-shaped frame these sit where the
